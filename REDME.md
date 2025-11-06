@@ -54,8 +54,8 @@ Le formulaire d’inscription comprend :
 
 ## Les liens :
 
-- Repo Github :
-- Vers la page :
+- Repo Github : https://github.com/Abdallah-Alher/Facebook_SignUp_Page.git
+- Vers la page : https://abdallah-alher.github.io/Facebook_SignUp_Page/
 
 ### Captures :
 
