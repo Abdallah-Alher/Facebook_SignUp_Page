@@ -65,7 +65,7 @@ input[type="text"],
 input[type="email"],
 input[type="password"],
 select {
-  border: 1px solid #ccd0d5;
+  border: 3px solid #ccd0d5;
   border-radius: 6px;
   height: 40px;
   font-size: 15px;
@@ -131,6 +131,7 @@ select:focus {
   height: 36px;
   padding: 0 10px;
   font-size: 14px;
+  cursor: pointer;
 }
 
 .gender-option input[type="radio"] {
@@ -172,11 +173,6 @@ select:focus {
   font-weight: 600;
   margin: 12px 0 0;
   display: block;
-  cursor: pointer;
-}
-
-.submit-btn:hover {
-  background-color: #36a420;
 }
 
 /* RESPONSIVE */
